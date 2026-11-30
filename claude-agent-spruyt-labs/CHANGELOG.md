@@ -1,5 +1,14 @@
 # Changelog
 
+## [1.0.140](https://github.com/anthony-spruyt/container-images/compare/claude-agent-spruyt-labs-1.0.139...claude-agent-spruyt-labs-1.0.140) (2026-11-30)
+
+
+### Dependencies
+
+* **deps:** update container image ghcr.io/anthony-spruyt/claude-agent-write to v1.0.121 ([#2971](https://github.com/anthony-spruyt/container-images/issues/2971)) ([26d973d](https://github.com/anthony-spruyt/container-images/commit/26d973d17c715c7c1fe1bf7faeabc57a8b09b216))
+* **deps:** update dependency fluxcd/flux2 to v2.10.1 ([#3001](https://github.com/anthony-spruyt/container-images/issues/3001)) ([bb7d106](https://github.com/anthony-spruyt/container-images/commit/bb7d10614a67d57cf7f0a24c1c8f60d388fc64e4))
+* **deps:** update dependency helmfile/helmfile to v1.8.5 ([#3003](https://github.com/anthony-spruyt/container-images/issues/3003)) ([e5e8714](https://github.com/anthony-spruyt/container-images/commit/e5e871402309fec024cfcca5e2acee48873854e2))
+
 ## [1.0.139](https://github.com/anthony-spruyt/container-images/compare/claude-agent-spruyt-labs-1.0.138...claude-agent-spruyt-labs-1.0.139) (2026-11-24)
 
 

@@ -1,5 +1,14 @@
 # Changelog
 
+## [1.1.19](https://github.com/anthony-spruyt/container-images/compare/claude-agent-read-1.1.18...claude-agent-read-1.1.19) (2026-11-30)
+
+
+### Dependencies
+
+* **deps:** update dependency @anthropic-ai/claude-code to v2.1.332 ([#2972](https://github.com/anthony-spruyt/container-images/issues/2972)) ([4d6c0b9](https://github.com/anthony-spruyt/container-images/commit/4d6c0b9125e4ce17629408730e0161a02a402bbf))
+* **deps:** update dependency burntsushi/ripgrep to v16 ([#3004](https://github.com/anthony-spruyt/container-images/issues/3004)) ([98b9edf](https://github.com/anthony-spruyt/container-images/commit/98b9edff7b871a0e65347382ba3ce79e496365be))
+* **deps:** update dependency cli/cli to v2.105.0 ([#2973](https://github.com/anthony-spruyt/container-images/issues/2973)) ([a5c42be](https://github.com/anthony-spruyt/container-images/commit/a5c42be5329812218824fc3ef93339e12a89fb30))
+
 ## [1.1.18](https://github.com/anthony-spruyt/container-images/compare/claude-agent-read-1.1.17...claude-agent-read-1.1.18) (2026-11-24)
 
 

@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.0.9](https://github.com/anthony-spruyt/container-images/compare/megalinter-typescript-1.0.8...megalinter-typescript-1.0.9) (2026-11-30)
+
+
+### Dependencies
+
+* **megalinter:** weekly linter version refresh ([#2999](https://github.com/anthony-spruyt/container-images/issues/2999)) ([caf8a33](https://github.com/anthony-spruyt/container-images/commit/caf8a336ff00fe7002c6ea5b953cb139c5ede848))
+
 ## [1.0.8](https://github.com/anthony-spruyt/container-images/compare/megalinter-typescript-1.0.7...megalinter-typescript-1.0.8) (2026-11-24)
 
 

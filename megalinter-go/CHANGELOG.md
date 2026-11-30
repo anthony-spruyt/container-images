@@ -1,5 +1,12 @@
 # Changelog
 
+## [2.1.10](https://github.com/anthony-spruyt/container-images/compare/megalinter-go-2.1.9...megalinter-go-2.1.10) (2026-11-30)
+
+
+### Dependencies
+
+* **megalinter:** weekly linter version refresh ([#2999](https://github.com/anthony-spruyt/container-images/issues/2999)) ([caf8a33](https://github.com/anthony-spruyt/container-images/commit/caf8a336ff00fe7002c6ea5b953cb139c5ede848))
+
 ## [2.1.9](https://github.com/anthony-spruyt/container-images/compare/megalinter-go-2.1.8...megalinter-go-2.1.9) (2026-11-24)
 
 
