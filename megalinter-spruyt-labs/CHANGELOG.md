@@ -1,5 +1,12 @@
 # Changelog
 
+## [3.1.12](https://github.com/anthony-spruyt/container-images/compare/megalinter-spruyt-labs-v3.1.11...megalinter-spruyt-labs-v3.1.12) (2026-11-30)
+
+
+### Dependencies
+
+* **megalinter:** weekly linter version refresh ([#2999](https://github.com/anthony-spruyt/container-images/issues/2999)) ([caf8a33](https://github.com/anthony-spruyt/container-images/commit/caf8a336ff00fe7002c6ea5b953cb139c5ede848))
+
 ## [3.1.11](https://github.com/anthony-spruyt/container-images/compare/megalinter-spruyt-labs-v3.1.10...megalinter-spruyt-labs-v3.1.11) (2026-11-24)
 
 

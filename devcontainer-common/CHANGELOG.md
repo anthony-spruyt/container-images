@@ -1,5 +1,14 @@
 # Changelog
 
+## [2.5.8](https://github.com/anthony-spruyt/container-images/compare/devcontainer-common-2.5.7...devcontainer-common-2.5.8) (2026-11-30)
+
+
+### Dependencies
+
+* **deps:** update container image mcr.microsoft.com/devcontainers/base to e15941f ([#2992](https://github.com/anthony-spruyt/container-images/issues/2992)) ([9f98a3c](https://github.com/anthony-spruyt/container-images/commit/9f98a3c755125c4ce35dbebe334b64ce9459b795))
+* **deps:** update dependency cli/cli to v2.105.0 ([#2973](https://github.com/anthony-spruyt/container-images/issues/2973)) ([a5c42be](https://github.com/anthony-spruyt/container-images/commit/a5c42be5329812218824fc3ef93339e12a89fb30))
+* **deps:** update dependency pipx to v1.19.0 ([#3013](https://github.com/anthony-spruyt/container-images/issues/3013)) ([b6f973d](https://github.com/anthony-spruyt/container-images/commit/b6f973dde8329b22f94f05e68b1357d5c63470ce))
+
 ## [2.5.7](https://github.com/anthony-spruyt/container-images/compare/devcontainer-common-2.5.6...devcontainer-common-2.5.7) (2026-11-24)
 
 

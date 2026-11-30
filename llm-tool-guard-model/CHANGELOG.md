@@ -1,5 +1,13 @@
 # Changelog
 
+## [1.1.8](https://github.com/anthony-spruyt/container-images/compare/llm-tool-guard-model-1.1.7...llm-tool-guard-model-1.1.8) (2026-11-30)
+
+
+### Bug Fixes
+
+* **deps:** update dependency numpy to v2.5.5 ([#2876](https://github.com/anthony-spruyt/container-images/issues/2876)) ([41d71b6](https://github.com/anthony-spruyt/container-images/commit/41d71b6e438337e100dc36ae9e4d3cf32addd46e))
+* **deps:** update dependency transformers to v5.24.0 ([#2996](https://github.com/anthony-spruyt/container-images/issues/2996)) ([acd071f](https://github.com/anthony-spruyt/container-images/commit/acd071f51e0b5ad7add519919475b89570eabbbe))
+
 ## [1.1.7](https://github.com/anthony-spruyt/container-images/compare/llm-tool-guard-model-1.1.6...llm-tool-guard-model-1.1.7) (2026-11-24)
 
 
