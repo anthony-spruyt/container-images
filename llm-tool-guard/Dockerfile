@@ -3,8 +3,8 @@ ARG PYTHON_VERSION=3.14-slim@sha256:9aaa474097d094040649f2162a627c0049b408f52138
 # renovate: datasource=github-releases depName=intel/compute-runtime versioning=loose
 ARG COMPUTE_RUNTIME_VERSION=26.44.40734.8
 ARG GMMLIB_VERSION=22.10.2
-ARG IGC_VERSION=2.42.6
-ARG IGC_BUILD=23070
+ARG IGC_VERSION=2.43.9
+ARG IGC_BUILD=23453
 
 FROM docker.io/astral/uv:0.13.12@sha256:9a080616fc96583cc7014041433121eec66b0e00d255a25b4d9ba81397716fbb AS uv
 
@@ -15,13 +15,13 @@ ARG COMPUTE_RUNTIME_VERSION
 ARG GMMLIB_VERSION
 ARG IGC_VERSION
 ARG IGC_BUILD
-ADD --checksum=sha256:96046069e94680b761df6e83ddc64244721178b826e3e1f8af3ca104cfd0c7c2 \
+ADD --checksum=sha256:9d54a23957cb695a9602d389e70d124b3734331a732e7e20074bb6894e221d22 \
     https://github.com/intel/compute-runtime/releases/download/${COMPUTE_RUNTIME_VERSION}/intel-opencl-icd_${COMPUTE_RUNTIME_VERSION}-0_amd64.deb /
 ADD --checksum=sha256:053fceadb84a1d2f9a30a0d1bc9b16424b3f1a90cc49900fcd80aadcf25c8a4d \
     https://github.com/intel/compute-runtime/releases/download/${COMPUTE_RUNTIME_VERSION}/libigdgmm12_${GMMLIB_VERSION}_amd64.deb /
-ADD --checksum=sha256:e20539632f2d99875d8f8b225d5da58b31f98baa54bb47c6328aa98ec473ab9d \
+ADD --checksum=sha256:552916f771d8ec69a04e88f7c5a760f29c9cb2302dbf721ebde2144eae94817f \
     https://github.com/intel/intel-graphics-compiler/releases/download/v${IGC_VERSION}/intel-igc-core-2_${IGC_VERSION}+${IGC_BUILD}_amd64.deb /
-ADD --checksum=sha256:7f5593cf828503ffb8450967768bde9209e22753bc576296e846b5a751011fa3 \
+ADD --checksum=sha256:aec09bf2e1f30f6bfb79597a42b3f7d9935c5835c5cfbf863f28ceff48fc88d6 \
     https://github.com/intel/intel-graphics-compiler/releases/download/v${IGC_VERSION}/intel-igc-opencl-2_${IGC_VERSION}+${IGC_BUILD}_amd64.deb /
 
 FROM python:${PYTHON_VERSION}
