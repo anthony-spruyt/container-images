@@ -42,13 +42,6 @@ def digest(text: str) -> str:
     return "sha256:" + hashlib.sha256(text.encode("utf-8", "surrogatepass")).hexdigest()
 
 
-def closed_transport_error() -> RuntimeError:
-    """Return what uvloop raises when a command is written to a connection whose transport is already closed."""
-    return RuntimeError(
-        "unable to perform operation on <TCPTransport closed=True reading=False 0x1>; the handler is closed"
-    )
-
-
 class FakeValkey:
     """In-memory stand-in for the async Valkey client; set down=True to make every call fail.
 
