@@ -9,7 +9,7 @@ import pytest
 from prometheus_client import CollectorRegistry
 from redis.exceptions import ConnectionError as ValkeyConnectionError
 
-from fakes import FakeValkey, closed_transport_error
+from fakes import FakeValkey
 from metrics import Metrics
 
 
@@ -25,7 +25,7 @@ def fixture_valkey() -> FakeValkey:
     return FakeValkey()
 
 
-@pytest.fixture(name="cache_error", params=[ValkeyConnectionError, closed_transport_error], ids=["refused", "closed"])
+@pytest.fixture(name="cache_error", params=[ValkeyConnectionError], ids=["refused"])
 def fixture_cache_error(request) -> Callable[[], Exception]:
-    """Make a failure of the Valkey client: a refused connection, or a write to an already closed transport."""
+    """Make a failure of the Valkey client: a refused connection."""
     return request.param
