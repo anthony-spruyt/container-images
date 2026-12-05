@@ -1,5 +1,15 @@
 # Changelog
 
+## [2.5.9](https://github.com/anthony-spruyt/container-images/compare/devcontainer-common-2.5.8...devcontainer-common-2.5.9) (2026-12-05)
+
+
+### Dependencies
+
+* **deps:** update dependency @aikidosec/safe-chain to v1.5.30 ([#3047](https://github.com/anthony-spruyt/container-images/issues/3047)) ([75a32ff](https://github.com/anthony-spruyt/container-images/commit/75a32ff7c46d0eb46d907df001e53b79bbb5b02e))
+* **deps:** update dependency cli/cli to v2.106.0 ([#3043](https://github.com/anthony-spruyt/container-images/issues/3043)) ([b59e715](https://github.com/anthony-spruyt/container-images/commit/b59e7155166028da8e98988dd954990bc368699e))
+* **deps:** update dependency pipx to v1.19.1 ([#3017](https://github.com/anthony-spruyt/container-images/issues/3017)) ([1282f0d](https://github.com/anthony-spruyt/container-images/commit/1282f0d4c7893b25db9ce7f9d6bef6e3f1e95f93))
+* **deps:** update dependency pipx to v1.19.2 ([#3060](https://github.com/anthony-spruyt/container-images/issues/3060)) ([96a80ec](https://github.com/anthony-spruyt/container-images/commit/96a80ec2f75eece7cdc921c3b689f1da38ac5755))
+
 ## [2.5.8](https://github.com/anthony-spruyt/container-images/compare/devcontainer-common-2.5.7...devcontainer-common-2.5.8) (2026-11-30)
 
 
