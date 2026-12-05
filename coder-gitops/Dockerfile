@@ -17,7 +17,7 @@ HEALTHCHECK NONE
 ARG CODER_VERSION=2.39.5
 
 # renovate: datasource=github-releases depName=kubernetes/kubernetes
-ARG KUBECTL_VERSION=v1.37.2
+ARG KUBECTL_VERSION=v1.37.3
 
 RUN apk upgrade --no-cache \
     && apk add --no-cache curl jq ca-certificates tzdata bash \
