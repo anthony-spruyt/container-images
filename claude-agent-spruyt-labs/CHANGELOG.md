@@ -1,5 +1,14 @@
 # Changelog
 
+## [1.0.141](https://github.com/anthony-spruyt/container-images/compare/claude-agent-spruyt-labs-1.0.140...claude-agent-spruyt-labs-1.0.141) (2026-12-05)
+
+
+### Dependencies
+
+* **deps:** update container image ghcr.io/anthony-spruyt/claude-agent-write to v1.0.122 ([#3021](https://github.com/anthony-spruyt/container-images/issues/3021)) ([eb70174](https://github.com/anthony-spruyt/container-images/commit/eb7017478244dfc117e525d3c7d7fabf6e2d86c3))
+* **deps:** update dependency helmfile/helmfile to v1.8.6 ([#3062](https://github.com/anthony-spruyt/container-images/issues/3062)) ([9e82856](https://github.com/anthony-spruyt/container-images/commit/9e8285672d5bfe5257a5de57f455d3f67a8cb55a))
+* **deps:** update dependency vmware-tanzu/velero to v1.19.0 ([#3008](https://github.com/anthony-spruyt/container-images/issues/3008)) ([7335981](https://github.com/anthony-spruyt/container-images/commit/7335981b15f694e1561de45874d9cfcfa6e48d7f))
+
 ## [1.0.140](https://github.com/anthony-spruyt/container-images/compare/claude-agent-spruyt-labs-1.0.139...claude-agent-spruyt-labs-1.0.140) (2026-11-30)
 
 
