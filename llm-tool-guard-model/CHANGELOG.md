@@ -1,5 +1,20 @@
 # Changelog
 
+## [1.1.9](https://github.com/anthony-spruyt/container-images/compare/llm-tool-guard-model-1.1.8...llm-tool-guard-model-1.1.9) (2026-12-06)
+
+
+### Bug Fixes
+
+* **deps:** update dependency transformers to v5.24.1 ([#3031](https://github.com/anthony-spruyt/container-images/issues/3031)) ([498b19b](https://github.com/anthony-spruyt/container-images/commit/498b19b13fb5d417ae3188fe9e4612f214346b77))
+
+
+### Dependencies
+
+* **deps:** update container image docker.io/astral/uv to v0.13.12 ([#3035](https://github.com/anthony-spruyt/container-images/issues/3035)) ([c7e908a](https://github.com/anthony-spruyt/container-images/commit/c7e908af3fe2cb6f9df78b0054d14d43980f265b))
+* **deps:** update container image python to f57c4c2 ([#3058](https://github.com/anthony-spruyt/container-images/issues/3058)) ([072ed41](https://github.com/anthony-spruyt/container-images/commit/072ed41b1e61929897512177af85aaeb6694bc4e))
+* **deps:** update dependency filelock to v4.3.0 [security] ([#3066](https://github.com/anthony-spruyt/container-images/issues/3066)) ([d37d868](https://github.com/anthony-spruyt/container-images/commit/d37d868a045416e711ae2eaa0b58c2727a4faf02))
+* **deps:** update dependency huggingface_hub to v2.5.0 ([#3048](https://github.com/anthony-spruyt/container-images/issues/3048)) ([593c258](https://github.com/anthony-spruyt/container-images/commit/593c258ad0c3c16af5865f9355f45233ab718f3a))
+
 ## [1.1.8](https://github.com/anthony-spruyt/container-images/compare/llm-tool-guard-model-1.1.7...llm-tool-guard-model-1.1.8) (2026-11-30)
 
 

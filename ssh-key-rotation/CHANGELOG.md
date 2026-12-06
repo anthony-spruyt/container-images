@@ -1,5 +1,12 @@
 # Changelog
 
+## [2.0.15](https://github.com/anthony-spruyt/container-images/compare/ssh-key-rotation-2.0.14...ssh-key-rotation-2.0.15) (2026-12-06)
+
+
+### Dependencies
+
+* **deps:** update dependency kubernetes/kubernetes to v1.37.3 ([#3041](https://github.com/anthony-spruyt/container-images/issues/3041)) ([16fc75d](https://github.com/anthony-spruyt/container-images/commit/16fc75d6153002e880a483d05b763786f120e7d6))
+
 ## [2.0.14](https://github.com/anthony-spruyt/container-images/compare/ssh-key-rotation-2.0.13...ssh-key-rotation-2.0.14) (2026-11-17)
 
 
