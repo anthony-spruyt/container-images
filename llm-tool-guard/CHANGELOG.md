@@ -1,5 +1,23 @@
 # Changelog
 
+## [1.7.11](https://github.com/anthony-spruyt/container-images/compare/llm-tool-guard-1.7.10...llm-tool-guard-1.7.11) (2026-12-06)
+
+
+### Bug Fixes
+
+* **deps:** update dependency redis to v8.2.0 ([#3009](https://github.com/anthony-spruyt/container-images/issues/3009)) ([4bb897c](https://github.com/anthony-spruyt/container-images/commit/4bb897c109907440927e86b69e8c2a99d6fb825a))
+* **deps:** update dependency transformers to v5.24.1 ([#3031](https://github.com/anthony-spruyt/container-images/issues/3031)) ([498b19b](https://github.com/anthony-spruyt/container-images/commit/498b19b13fb5d417ae3188fe9e4612f214346b77))
+* **deps:** update dependency uvicorn to v0.55.0 ([#3064](https://github.com/anthony-spruyt/container-images/issues/3064)) ([48df0ef](https://github.com/anthony-spruyt/container-images/commit/48df0ef08cc31eaed18af467a48a452e55e8036d))
+
+
+### Dependencies
+
+* **deps:** update container image docker.io/astral/uv to v0.13.12 ([#3035](https://github.com/anthony-spruyt/container-images/issues/3035)) ([c7e908a](https://github.com/anthony-spruyt/container-images/commit/c7e908af3fe2cb6f9df78b0054d14d43980f265b))
+* **deps:** update container image docker.io/valkey/valkey to v9.2.1 ([#3046](https://github.com/anthony-spruyt/container-images/issues/3046)) ([6fddc4e](https://github.com/anthony-spruyt/container-images/commit/6fddc4e39259b4345acd22ae6c708f10cd43a871))
+* **deps:** update container image python to f57c4c2 ([#3058](https://github.com/anthony-spruyt/container-images/issues/3058)) ([072ed41](https://github.com/anthony-spruyt/container-images/commit/072ed41b1e61929897512177af85aaeb6694bc4e))
+* **deps:** update dependency filelock to v4.3.0 [security] ([#3066](https://github.com/anthony-spruyt/container-images/issues/3066)) ([d37d868](https://github.com/anthony-spruyt/container-images/commit/d37d868a045416e711ae2eaa0b58c2727a4faf02))
+* **deps:** update dependency intel/compute-runtime to v26.44.40734.8 ([#3049](https://github.com/anthony-spruyt/container-images/issues/3049)) ([77ddc1e](https://github.com/anthony-spruyt/container-images/commit/77ddc1ee357d866530e6f8dd926d75f07178e3d0))
+
 ## [1.7.10](https://github.com/anthony-spruyt/container-images/compare/llm-tool-guard-1.7.9...llm-tool-guard-1.7.10) (2026-11-30)
 
 

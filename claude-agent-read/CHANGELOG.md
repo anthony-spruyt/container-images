@@ -1,5 +1,18 @@
 # Changelog
 
+## [1.1.20](https://github.com/anthony-spruyt/container-images/compare/claude-agent-read-1.1.19...claude-agent-read-1.1.20) (2026-12-06)
+
+
+### Dependencies
+
+* **deps:** update dependency @aikidosec/safe-chain to v1.5.30 ([#3047](https://github.com/anthony-spruyt/container-images/issues/3047)) ([75a32ff](https://github.com/anthony-spruyt/container-images/commit/75a32ff7c46d0eb46d907df001e53b79bbb5b02e))
+* **deps:** update dependency @anthropic-ai/claude-code to v2.1.333 ([#3026](https://github.com/anthony-spruyt/container-images/issues/3026)) ([b14123d](https://github.com/anthony-spruyt/container-images/commit/b14123dfbff7da1c02caec3cf890cd47581da05a))
+* **deps:** update dependency @anthropic-ai/claude-code to v2.1.334 ([#3029](https://github.com/anthony-spruyt/container-images/issues/3029)) ([8915aee](https://github.com/anthony-spruyt/container-images/commit/8915aeec882a8dd6a9046ce66b21103ab0ba2a62))
+* **deps:** update dependency @anthropic-ai/claude-code to v2.1.335 ([#3042](https://github.com/anthony-spruyt/container-images/issues/3042)) ([8f699af](https://github.com/anthony-spruyt/container-images/commit/8f699afa51df26d686f104d6f1fe7c3835ff9c5c))
+* **deps:** update dependency @anthropic-ai/claude-code to v2.1.336 ([#3053](https://github.com/anthony-spruyt/container-images/issues/3053)) ([66f3d52](https://github.com/anthony-spruyt/container-images/commit/66f3d52fa63c9ecca9918e2ca823e31ad0ec0edf))
+* **deps:** update dependency @anthropic-ai/claude-code to v2.1.337 ([#3056](https://github.com/anthony-spruyt/container-images/issues/3056)) ([c33a043](https://github.com/anthony-spruyt/container-images/commit/c33a04313820fda4912188b35fbacb2c3d1728b0))
+* **deps:** update dependency cli/cli to v2.106.0 ([#3043](https://github.com/anthony-spruyt/container-images/issues/3043)) ([b59e715](https://github.com/anthony-spruyt/container-images/commit/b59e7155166028da8e98988dd954990bc368699e))
+
 ## [1.1.19](https://github.com/anthony-spruyt/container-images/compare/claude-agent-read-1.1.18...claude-agent-read-1.1.19) (2026-11-30)
 
 
