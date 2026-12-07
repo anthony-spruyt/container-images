@@ -165,7 +165,7 @@ dependencies = [
 [package.metadata]
 requires-dist = [
     { name = "numpy", specifier = "==2.5.5" },
-    { name = "openvino", specifier = "==2026.4.1" },
+    { name = "openvino", specifier = "==2026.5.0" },
     { name = "torch", specifier = "==2.15.0+cpu", index = "https://download.pytorch.org/whl/cpu" },
     { name = "transformers", specifier = "==5.24.1" },
 ]
@@ -245,15 +245,17 @@ wheels = [
 
 [[package]]
 name = "openvino"
-version = "2026.4.1"
+version = "2026.5.0"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "numpy" },
     { name = "openvino-telemetry" },
 ]
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/77/cf/830aff97404d73b8ada3ba3f02a626089a384299322cb94b52c37eaebd18/openvino-2026.4.1-22982-cp314-cp314-manylinux_2_28_x86_64.whl", hash = "sha256:3631dd889dccf3d5087775948590a6609a662f90c24a9cf85bb4dfa0cdd7fd2f", size = 59145072, upload-time = "2026-10-01T09:59:24.04Z" },
-    { url = "https://files.pythonhosted.org/packages/e6/81/f437957dbb73002e38a3c25cfcb0eddf3faa3b328bae586836d40ff13cc2/openvino-2026.4.1-22982-cp314-cp314t-manylinux_2_28_x86_64.whl", hash = "sha256:645e8788370b1037cc21d19078f2f235478292e23938b00ab4fe0d2614a5f7d0", size = 59189953, upload-time = "2026-10-01T09:59:39.877Z" },
+    { url = "https://files.pythonhosted.org/packages/da/a2/91aaafc937345a7285cf4cba505081c5eeb06b41caf4fdade8f7f6d873a9/openvino-2026.5.0-23836-cp314-cp314-manylinux_2_28_x86_64.whl", hash = "sha256:c97e18886f1900b702e90f7e921a8dea1d4f6153b0069374e13b61b36c8f8838", size = 59648013, upload-time = "2026-11-30T09:51:46.117Z" },
+    { url = "https://files.pythonhosted.org/packages/8f/9b/32de82e9f0652ae771db65d7df190fa090d76f533c304e0dd34e5e3fe88c/openvino-2026.5.0-23836-cp314-cp314t-manylinux_2_28_x86_64.whl", hash = "sha256:860dd20c6879e7a0432e1ff95070c51447b06e1e9646c8f158ceb7ab604ed06d", size = 59692273, upload-time = "2026-11-30T11:10:15.653Z" },
+    { url = "https://files.pythonhosted.org/packages/54/ce/503c32acbd7b3f4aa50d76a94afdb73eb238da834e2010cfb34b82393f2e/openvino-2026.5.0-23836-cp315-cp315-manylinux_2_28_x86_64.whl", hash = "sha256:d7ec8e792ad1a6f7724bf8647f824f5cb2238442a336e62c09ef1cd38b056b3f", size = 59646932, upload-time = "2026-11-30T11:10:37.922Z" },
+    { url = "https://files.pythonhosted.org/packages/79/fa/ac861c92d1491a44a0db33c938ada7ef3a2a35bd665764de3707da9ea8ee/openvino-2026.5.0-23836-cp315-cp315t-manylinux_2_28_x86_64.whl", hash = "sha256:5d5a75331252b7335ecbcb4c22cfd127bc4e67464473646894e61d10aeae4cb2", size = 59699626, upload-time = "2026-11-30T11:10:59.474Z" },
 ]
 
 [[package]]
