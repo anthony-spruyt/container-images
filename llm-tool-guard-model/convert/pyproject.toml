@@ -5,7 +5,7 @@ requires-python = ">=3.14"
 dependencies = [
     "torch==2.15.0+cpu",
     "transformers==5.24.1",
-    "openvino==2026.4.1",
+    "openvino==2026.5.0",
     "numpy==2.5.5",
 ]
 
