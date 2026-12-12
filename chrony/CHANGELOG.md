@@ -1,5 +1,12 @@
 # Changelog
 
+## [5.0.10](https://github.com/anthony-spruyt/container-images/compare/chrony-5.0.9...chrony-5.0.10) (2026-12-12)
+
+
+### Dependencies
+
+* **deps:** update container image alpine to v3.25 ([#3102](https://github.com/anthony-spruyt/container-images/issues/3102)) ([9e185c9](https://github.com/anthony-spruyt/container-images/commit/9e185c96dc12d6da0b713c631c71ce04ee932f49))
+
 ## [5.0.9](https://github.com/anthony-spruyt/container-images/compare/chrony-5.0.8...chrony-5.0.9) (2026-11-17)
 
 
