@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.0.10](https://github.com/anthony-spruyt/container-images/compare/megalinter-base-1.0.9...megalinter-base-1.0.10) (2026-12-12)
+
+
+### Dependencies
+
+* **megalinter:** rebuild flavors for updated language definitions ([#3085](https://github.com/anthony-spruyt/container-images/issues/3085)) ([860de1a](https://github.com/anthony-spruyt/container-images/commit/860de1a2ae74daf3e5704241402cd75a1bd2e722))
+
 ## [1.0.9](https://github.com/anthony-spruyt/container-images/compare/megalinter-base-1.0.8...megalinter-base-1.0.9) (2026-11-30)
 
 

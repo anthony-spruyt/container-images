@@ -1,5 +1,14 @@
 # Changelog
 
+## [1.0.35](https://github.com/anthony-spruyt/container-images/compare/coder-gitops-1.0.34...coder-gitops-1.0.35) (2026-12-12)
+
+
+### Dependencies
+
+* **deps:** update container image alpine to v3.25 ([#3102](https://github.com/anthony-spruyt/container-images/issues/3102)) ([9e185c9](https://github.com/anthony-spruyt/container-images/commit/9e185c96dc12d6da0b713c631c71ce04ee932f49))
+* **deps:** update dependency coder to v2.39.5 ([#3038](https://github.com/anthony-spruyt/container-images/issues/3038)) ([aff1428](https://github.com/anthony-spruyt/container-images/commit/aff14289872df8b9dd71ec79a9cbc6e3225deb90))
+* **deps:** update dependency kubernetes/kubernetes to v1.37.3 ([#3041](https://github.com/anthony-spruyt/container-images/issues/3041)) ([16fc75d](https://github.com/anthony-spruyt/container-images/commit/16fc75d6153002e880a483d05b763786f120e7d6))
+
 ## [1.0.34](https://github.com/anthony-spruyt/container-images/compare/coder-gitops-1.0.33...coder-gitops-1.0.34) (2026-11-24)
 
 
