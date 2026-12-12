@@ -1,5 +1,12 @@
 # Changelog
 
+## [2.1.11](https://github.com/anthony-spruyt/container-images/compare/megalinter-go-2.1.10...megalinter-go-2.1.11) (2026-12-12)
+
+
+### Dependencies
+
+* **megalinter:** rebuild flavors for updated language definitions ([#3085](https://github.com/anthony-spruyt/container-images/issues/3085)) ([860de1a](https://github.com/anthony-spruyt/container-images/commit/860de1a2ae74daf3e5704241402cd75a1bd2e722))
+
 ## [2.1.10](https://github.com/anthony-spruyt/container-images/compare/megalinter-go-2.1.9...megalinter-go-2.1.10) (2026-11-30)
 
 

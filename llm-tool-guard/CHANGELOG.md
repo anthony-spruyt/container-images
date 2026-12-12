@@ -1,5 +1,33 @@
 # Changelog
 
+## [1.7.11](https://github.com/anthony-spruyt/container-images/compare/llm-tool-guard-1.7.10...llm-tool-guard-1.7.11) (2026-12-12)
+
+
+### Bug Fixes
+
+* **deps:** update dependency fastapi to v0.165.1 ([#3095](https://github.com/anthony-spruyt/container-images/issues/3095)) ([b8181dd](https://github.com/anthony-spruyt/container-images/commit/b8181dd1cb4044724c23e43e4e17399ddba4e46c))
+* **deps:** update dependency httpx2 to v2.17.0 ([#3076](https://github.com/anthony-spruyt/container-images/issues/3076)) ([9baf685](https://github.com/anthony-spruyt/container-images/commit/9baf685bef38adcc8921f9b39c67fcd6b3257ff4))
+* **deps:** update dependency httpx2 to v2.17.1 ([#3096](https://github.com/anthony-spruyt/container-images/issues/3096)) ([626ca85](https://github.com/anthony-spruyt/container-images/commit/626ca85b58c838914dfa9d2d63cccc0ee9a3ffda))
+* **deps:** update dependency httpx2 to v2.18.0 ([#3109](https://github.com/anthony-spruyt/container-images/issues/3109)) ([1d87183](https://github.com/anthony-spruyt/container-images/commit/1d87183e341cc15222a9e05d539fb4ba34232e34))
+* **deps:** update dependency openvino to v2026.5.0 ([#3077](https://github.com/anthony-spruyt/container-images/issues/3077)) ([1d42971](https://github.com/anthony-spruyt/container-images/commit/1d4297138094c810aef1a61414cf1977cc289f12))
+* **deps:** update dependency redis to v8.2.0 ([#3009](https://github.com/anthony-spruyt/container-images/issues/3009)) ([4bb897c](https://github.com/anthony-spruyt/container-images/commit/4bb897c109907440927e86b69e8c2a99d6fb825a))
+* **deps:** update dependency transformers to v5.24.1 ([#3031](https://github.com/anthony-spruyt/container-images/issues/3031)) ([498b19b](https://github.com/anthony-spruyt/container-images/commit/498b19b13fb5d417ae3188fe9e4612f214346b77))
+* **deps:** update dependency transformers to v5.25.0 ([#3086](https://github.com/anthony-spruyt/container-images/issues/3086)) ([95b3a24](https://github.com/anthony-spruyt/container-images/commit/95b3a24d35672ce20fd7c8794a2d3353d0d5fcec))
+* **deps:** update dependency transformers to v5.25.1 ([#3089](https://github.com/anthony-spruyt/container-images/issues/3089)) ([6715622](https://github.com/anthony-spruyt/container-images/commit/6715622c4d56bab48f9d912975c2de551401609b))
+* **deps:** update dependency transformers to v5.26.0 ([#3103](https://github.com/anthony-spruyt/container-images/issues/3103)) ([f55da37](https://github.com/anthony-spruyt/container-images/commit/f55da37c961d0ad9d65c12b139951b55949a791e))
+* **deps:** update dependency uvicorn to v0.55.0 ([#3064](https://github.com/anthony-spruyt/container-images/issues/3064)) ([48df0ef](https://github.com/anthony-spruyt/container-images/commit/48df0ef08cc31eaed18af467a48a452e55e8036d))
+
+
+### Dependencies
+
+* **deps:** update container image docker.io/astral/uv to v0.13.12 ([#3035](https://github.com/anthony-spruyt/container-images/issues/3035)) ([c7e908a](https://github.com/anthony-spruyt/container-images/commit/c7e908af3fe2cb6f9df78b0054d14d43980f265b))
+* **deps:** update container image docker.io/astral/uv to v0.13.13 ([#3107](https://github.com/anthony-spruyt/container-images/issues/3107)) ([d3a1f5f](https://github.com/anthony-spruyt/container-images/commit/d3a1f5f39f270d268b7f10422a2e07208f0e9db0))
+* **deps:** update container image docker.io/valkey/valkey to 1b0f8bd ([#3117](https://github.com/anthony-spruyt/container-images/issues/3117)) ([8a76b8d](https://github.com/anthony-spruyt/container-images/commit/8a76b8d563973ac266d33556cfc44ad70920a291))
+* **deps:** update container image docker.io/valkey/valkey to v9.2.1 ([#3046](https://github.com/anthony-spruyt/container-images/issues/3046)) ([6fddc4e](https://github.com/anthony-spruyt/container-images/commit/6fddc4e39259b4345acd22ae6c708f10cd43a871))
+* **deps:** update container image python to f57c4c2 ([#3058](https://github.com/anthony-spruyt/container-images/issues/3058)) ([072ed41](https://github.com/anthony-spruyt/container-images/commit/072ed41b1e61929897512177af85aaeb6694bc4e))
+* **deps:** update dependency filelock to v4.3.0 [security] ([#3066](https://github.com/anthony-spruyt/container-images/issues/3066)) ([d37d868](https://github.com/anthony-spruyt/container-images/commit/d37d868a045416e711ae2eaa0b58c2727a4faf02))
+* **deps:** update dependency intel/compute-runtime to v26.44.40734.8 ([#3049](https://github.com/anthony-spruyt/container-images/issues/3049)) ([77ddc1e](https://github.com/anthony-spruyt/container-images/commit/77ddc1ee357d866530e6f8dd926d75f07178e3d0))
+
 ## [1.7.10](https://github.com/anthony-spruyt/container-images/compare/llm-tool-guard-1.7.9...llm-tool-guard-1.7.10) (2026-11-30)
 
 

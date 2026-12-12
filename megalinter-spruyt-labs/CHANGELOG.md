@@ -1,5 +1,14 @@
 # Changelog
 
+## [3.1.13](https://github.com/anthony-spruyt/container-images/compare/megalinter-spruyt-labs-v3.1.12...megalinter-spruyt-labs-v3.1.13) (2026-12-12)
+
+
+### Dependencies
+
+* **deps:** update dependency @biomejs/biome to v2.6.10 ([#3094](https://github.com/anthony-spruyt/container-images/issues/3094)) ([4bfdac1](https://github.com/anthony-spruyt/container-images/commit/4bfdac1bfac51843f52f4a5d8a1fbdf3800ed563))
+* **deps:** update dependency @biomejs/biome to v2.6.9 ([#3030](https://github.com/anthony-spruyt/container-images/issues/3030)) ([7616839](https://github.com/anthony-spruyt/container-images/commit/76168397023cfb090c8117c755e81a3a0b75c53e))
+* **megalinter:** rebuild flavors for updated language definitions ([#3085](https://github.com/anthony-spruyt/container-images/issues/3085)) ([860de1a](https://github.com/anthony-spruyt/container-images/commit/860de1a2ae74daf3e5704241402cd75a1bd2e722))
+
 ## [3.1.12](https://github.com/anthony-spruyt/container-images/compare/megalinter-spruyt-labs-v3.1.11...megalinter-spruyt-labs-v3.1.12) (2026-11-30)
 
 
