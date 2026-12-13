@@ -2,7 +2,7 @@
 # Pinned to a digest by Renovate once claude-agent-write publishes; until then
 # :latest resolves the most recent write build.
 # renovate: datasource=docker depName=ghcr.io/anthony-spruyt/claude-agent-write versioning=semver
-FROM ghcr.io/anthony-spruyt/claude-agent-write:1.0.122@sha256:54966d5e733704545238ef2bd608b15205b7388c5474e029102f2e57b035cdb0
+FROM ghcr.io/anthony-spruyt/claude-agent-write:1.0.123@sha256:886163537dba6598217ff2ae62219f32173219eae57113a8ad191a506e426627
 
 # Ephemeral agent pod — lifespan managed by n8n spawner
 HEALTHCHECK NONE
