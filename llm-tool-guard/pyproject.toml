@@ -6,7 +6,7 @@ dependencies = [
     "fastapi==0.165.2",
     "httpx2==2.18.1",
     "uvicorn[standard]==0.56.0",
-    "transformers==5.26.0",
+    "transformers==5.27.0",
     "tokenizers==0.23.3",
     "openvino==2026.5.0",
     "numpy==2.5.5",
