@@ -15,7 +15,7 @@ MODEL_IMAGE="llm-tool-guard-model-test:$SUFFIX"
 HUB="$(mktemp -d)"
 TOKEN="test-token-$SUFFIX"
 # renovate: datasource=docker depName=docker.io/valkey/valkey
-VALKEY_IMAGE="docker.io/valkey/valkey:9.2.1@sha256:1b0f8bddc9e92cfb06880738844dcfab84133c7b6a4825f5379cfcd7b8d53c70"
+VALKEY_IMAGE="docker.io/valkey/valkey:9.2.2@sha256:1789cb9924bde095461d6d1f4543deefa5929aaff7808a86f4b8f0f275a60b91"
 
 # Uncompressed image ceiling: fails loudly if torch or model weights land in the image.
 MAX_IMAGE_BYTES=$((1500 * 1000 * 1000))
