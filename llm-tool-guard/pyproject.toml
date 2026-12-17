@@ -8,7 +8,7 @@ dependencies = [
     "uvicorn[standard]==0.56.0",
     "transformers==5.27.0",
     "tokenizers==0.23.3",
-    "openvino==2026.5.0",
+    "openvino==2026.5.1",
     "numpy==2.5.5",
     "pydantic==2.14.4",
     "redis==8.2.0",
