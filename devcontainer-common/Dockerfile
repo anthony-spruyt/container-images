@@ -34,9 +34,7 @@ RUN export PIPX_HOME="/usr/local/py-utils" \
     && export PIPX_BIN_DIR="/usr/local/py-utils/bin" \
     && mkdir -p "$PIPX_HOME" "$PIPX_BIN_DIR" \
     && pip install --no-cache-dir "pipx==${PIPX_VERSION}" \
-    && pipx install "pre-commit==${PRE_COMMIT_VERSION}" \
-    # without --force, inject skips nodeenv (exit 0) because pre-commit already installed it
-    && pipx inject --force pre-commit "nodeenv==${NODEENV_VERSION}"
+    && pipx install --preinstall "nodeenv==${NODEENV_VERSION}" "pre-commit==${PRE_COMMIT_VERSION}"
 
 COPY assets/podman /usr/local/bin/podman
 COPY assets/agent-run /usr/local/bin/agent-run
