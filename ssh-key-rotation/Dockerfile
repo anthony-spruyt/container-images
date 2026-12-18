@@ -18,7 +18,7 @@ FROM alpine:3.25@sha256:69447917796609cfd4bc55d0e4989e311549510ca3c5ee4eb768e25d
 HEALTHCHECK NONE
 
 # renovate: datasource=github-releases depName=kubernetes/kubernetes
-ARG KUBECTL_VERSION=v1.37.3
+ARG KUBECTL_VERSION=v1.37.4
 
 # Changing the stamp busts the build cache so apk upgrade fetches current packages
 COPY .rebuild-stamp /etc/rebuild-stamp
