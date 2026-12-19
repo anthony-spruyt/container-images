@@ -1,5 +1,17 @@
 # Changelog
 
+## [1.0.142](https://github.com/anthony-spruyt/container-images/compare/claude-agent-spruyt-labs-1.0.141...claude-agent-spruyt-labs-1.0.142) (2026-12-19)
+
+
+### Dependencies
+
+* **deps:** update container image ghcr.io/anthony-spruyt/claude-agent-write to v1.0.123 ([#3125](https://github.com/anthony-spruyt/container-images/issues/3125)) ([0d2334d](https://github.com/anthony-spruyt/container-images/commit/0d2334d28cfb6e8cfb784c6c4bfff13d4f831e1b))
+* **deps:** update dependency cloudnative-pg/cloudnative-pg to v1.31.0 ([#3172](https://github.com/anthony-spruyt/container-images/issues/3172)) ([cb7240e](https://github.com/anthony-spruyt/container-images/commit/cb7240e1694db91ef9bd877fef3352818178ebe4))
+* **deps:** update dependency helm/helm to v4.3.3 ([#3135](https://github.com/anthony-spruyt/container-images/issues/3135)) ([c02640d](https://github.com/anthony-spruyt/container-images/commit/c02640d0d54231c7b576a8829fe02a2d6c4a2cf5))
+* **deps:** update dependency helmfile/helmfile to v1.8.7 ([#3130](https://github.com/anthony-spruyt/container-images/issues/3130)) ([fc9a4e7](https://github.com/anthony-spruyt/container-images/commit/fc9a4e793c883b2922e6cc6ff76d8ff254e7441e))
+* **deps:** update dependency helmfile/helmfile to v1.9.0 ([#3189](https://github.com/anthony-spruyt/container-images/issues/3189)) ([580ff08](https://github.com/anthony-spruyt/container-images/commit/580ff0844ef11eef1c92d0577d576b2242a0bb08))
+* **deps:** update dependency kubernetes/kubernetes to v1.37.4 ([#3151](https://github.com/anthony-spruyt/container-images/issues/3151)) ([27915fa](https://github.com/anthony-spruyt/container-images/commit/27915fa77eac917cc9a669973f8cc0b4bfc6d17f))
+
 ## [1.0.141](https://github.com/anthony-spruyt/container-images/compare/claude-agent-spruyt-labs-1.0.140...claude-agent-spruyt-labs-1.0.141) (2026-12-12)
 
 

@@ -1,5 +1,19 @@
 # Changelog
 
+## [1.1.21](https://github.com/anthony-spruyt/container-images/compare/claude-agent-read-1.1.20...claude-agent-read-1.1.21) (2026-12-19)
+
+
+### Dependencies
+
+* **deps:** update dependency @aikidosec/safe-chain to v1.5.31 ([#3157](https://github.com/anthony-spruyt/container-images/issues/3157)) ([c07e5b3](https://github.com/anthony-spruyt/container-images/commit/c07e5b3accfb1099aae45e8ee2cfc27e55dbb8ad))
+* **deps:** update dependency @anthropic-ai/claude-code to v2.1.347 ([#3140](https://github.com/anthony-spruyt/container-images/issues/3140)) ([b233d61](https://github.com/anthony-spruyt/container-images/commit/b233d61e775d81227629e7390fee6e4e81705262))
+* **deps:** update dependency @anthropic-ai/claude-code to v2.1.348 ([#3147](https://github.com/anthony-spruyt/container-images/issues/3147)) ([363092f](https://github.com/anthony-spruyt/container-images/commit/363092f192890b6798acc534cfdd274cf55b7026))
+* **deps:** update dependency @anthropic-ai/claude-code to v2.1.351 ([#3162](https://github.com/anthony-spruyt/container-images/issues/3162)) ([7b897ad](https://github.com/anthony-spruyt/container-images/commit/7b897ad9f05456111c55892e065cb6dd2013df12))
+* **deps:** update dependency @anthropic-ai/claude-code to v2.1.352 ([#3170](https://github.com/anthony-spruyt/container-images/issues/3170)) ([ca1903f](https://github.com/anthony-spruyt/container-images/commit/ca1903ff25c3a5d745fc0ff9d8bbacf1daef1d9a))
+* **deps:** update dependency @anthropic-ai/claude-code to v2.1.353 ([#3187](https://github.com/anthony-spruyt/container-images/issues/3187)) ([620455b](https://github.com/anthony-spruyt/container-images/commit/620455b5872a2ce6cf9b0ea76521ae5f58a07a60))
+* **deps:** update dependency cli/cli to v2.107.0 ([#3171](https://github.com/anthony-spruyt/container-images/issues/3171)) ([874e523](https://github.com/anthony-spruyt/container-images/commit/874e523cb926a0416c643b69e6dbd92a4f91cb52))
+* **deps:** update node.js to v26.15.0 ([#3137](https://github.com/anthony-spruyt/container-images/issues/3137)) ([30d0426](https://github.com/anthony-spruyt/container-images/commit/30d0426d7abc8e8cf1d63c9c4c5dc32b4eef2fa0))
+
 ## [1.1.20](https://github.com/anthony-spruyt/container-images/compare/claude-agent-read-1.1.19...claude-agent-read-1.1.20) (2026-12-12)
 
 
