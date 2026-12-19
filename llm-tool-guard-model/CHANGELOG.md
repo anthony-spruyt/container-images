@@ -1,5 +1,21 @@
 # Changelog
 
+## [1.1.10](https://github.com/anthony-spruyt/container-images/compare/llm-tool-guard-model-1.1.9...llm-tool-guard-model-1.1.10) (2026-12-19)
+
+
+### Bug Fixes
+
+* **deps:** update dependency openvino to v2026.5.1 ([#3163](https://github.com/anthony-spruyt/container-images/issues/3163)) ([303fcc1](https://github.com/anthony-spruyt/container-images/commit/303fcc12efc11fc33e70de9dcb0a25527589a578))
+* **deps:** update dependency transformers to v5.27.0 ([#3088](https://github.com/anthony-spruyt/container-images/issues/3088)) ([547df68](https://github.com/anthony-spruyt/container-images/commit/547df68a20a56955eaca83922724c905fd9b77b9))
+* **deps:** update dependency transformers to v5.27.1 ([#3188](https://github.com/anthony-spruyt/container-images/issues/3188)) ([3884be7](https://github.com/anthony-spruyt/container-images/commit/3884be730ad08075ae04d8aeea19810212091f8b))
+
+
+### Dependencies
+
+* **deps:** update container image docker.io/astral/uv to v0.13.14 ([#3169](https://github.com/anthony-spruyt/container-images/issues/3169)) ([3f7f71c](https://github.com/anthony-spruyt/container-images/commit/3f7f71caa68a2e7c3c8fbe5651dd58de72f1ffe7))
+* **deps:** update container image python to 03d49e0 ([#3185](https://github.com/anthony-spruyt/container-images/issues/3185)) ([8ea4e58](https://github.com/anthony-spruyt/container-images/commit/8ea4e583fec91f945880d55371f1d3b309a56e1f))
+* **deps:** update dependency huggingface_hub to v2.7.0 ([#3154](https://github.com/anthony-spruyt/container-images/issues/3154)) ([1b6221e](https://github.com/anthony-spruyt/container-images/commit/1b6221e3a5986fcbf1af1df268a7b9b8f639303b))
+
 ## [1.1.9](https://github.com/anthony-spruyt/container-images/compare/llm-tool-guard-model-1.1.8...llm-tool-guard-model-1.1.9) (2026-12-12)
 
 
