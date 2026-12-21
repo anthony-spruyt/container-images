@@ -5,7 +5,7 @@ requires-python = ">=3.14"
 dependencies = [
     "fastapi==0.168.0",
     "httpx2==2.18.1",
-    "uvicorn[standard]==0.56.0",
+    "uvicorn[standard]==0.57.0",
     "transformers==5.27.1",
     "tokenizers==0.23.3",
     "openvino==2026.5.1",
