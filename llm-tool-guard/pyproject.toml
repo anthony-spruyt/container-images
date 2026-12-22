@@ -11,7 +11,7 @@ dependencies = [
     "openvino==2026.5.1",
     "numpy==2.5.5",
     "pydantic==2.14.4",
-    "redis==8.2.0",
+    "redis==8.2.1",
     "prometheus-client==0.27.0",
 ]
 
