@@ -1,5 +1,31 @@
 # Changelog
 
+## [1.7.12](https://github.com/anthony-spruyt/container-images/compare/llm-tool-guard-1.7.11...llm-tool-guard-1.7.12) (2026-12-23)
+
+
+### Bug Fixes
+
+* **deps:** update dependency fastapi to v0.165.2 ([#3069](https://github.com/anthony-spruyt/container-images/issues/3069)) ([a90169a](https://github.com/anthony-spruyt/container-images/commit/a90169a3acb8370f60c45657e824c105de98321b))
+* **deps:** update dependency fastapi to v0.166.0 ([#3152](https://github.com/anthony-spruyt/container-images/issues/3152)) ([704b920](https://github.com/anthony-spruyt/container-images/commit/704b9209b37c59a3ea285e68a1cddd23f5c29fab))
+* **deps:** update dependency fastapi to v0.168.0 ([#3201](https://github.com/anthony-spruyt/container-images/issues/3201)) ([8cf29ba](https://github.com/anthony-spruyt/container-images/commit/8cf29baba23311cb809630effde08b3d6ca25e31))
+* **deps:** update dependency fastapi to v0.168.1 ([#3168](https://github.com/anthony-spruyt/container-images/issues/3168)) ([bde6654](https://github.com/anthony-spruyt/container-images/commit/bde66540bc5ba7592e57c5f355c1f47896b0932d))
+* **deps:** update dependency httpx2 to v2.18.1 ([#3141](https://github.com/anthony-spruyt/container-images/issues/3141)) ([cb9bcf5](https://github.com/anthony-spruyt/container-images/commit/cb9bcf5a3e4410a9fcbef5550ff1121e5119a8c8))
+* **deps:** update dependency openvino to v2026.5.1 ([#3163](https://github.com/anthony-spruyt/container-images/issues/3163)) ([303fcc1](https://github.com/anthony-spruyt/container-images/commit/303fcc12efc11fc33e70de9dcb0a25527589a578))
+* **deps:** update dependency prometheus-client to v0.27.0 ([#3226](https://github.com/anthony-spruyt/container-images/issues/3226)) ([531fe59](https://github.com/anthony-spruyt/container-images/commit/531fe59eb90fab040a98df2076658dc826871b58))
+* **deps:** update dependency redis to v8.2.1 ([#3215](https://github.com/anthony-spruyt/container-images/issues/3215)) ([f2ed5e0](https://github.com/anthony-spruyt/container-images/commit/f2ed5e0832d870de8580504ca6260e4c820a5e1c))
+* **deps:** update dependency transformers to v5.27.0 ([#3088](https://github.com/anthony-spruyt/container-images/issues/3088)) ([547df68](https://github.com/anthony-spruyt/container-images/commit/547df68a20a56955eaca83922724c905fd9b77b9))
+* **deps:** update dependency transformers to v5.27.1 ([#3188](https://github.com/anthony-spruyt/container-images/issues/3188)) ([3884be7](https://github.com/anthony-spruyt/container-images/commit/3884be730ad08075ae04d8aeea19810212091f8b))
+* **deps:** update dependency uvicorn to v0.56.0 ([#3142](https://github.com/anthony-spruyt/container-images/issues/3142)) ([5fd0a9c](https://github.com/anthony-spruyt/container-images/commit/5fd0a9c525b03da7a1f4ec3bed138b005f465379))
+* **deps:** update dependency uvicorn to v0.57.0 ([#3218](https://github.com/anthony-spruyt/container-images/issues/3218)) ([e577a5e](https://github.com/anthony-spruyt/container-images/commit/e577a5efd12b6dd39e3dba38405bbdf30659cbae))
+
+
+### Dependencies
+
+* **deps:** update container image docker.io/astral/uv to v0.13.14 ([#3169](https://github.com/anthony-spruyt/container-images/issues/3169)) ([3f7f71c](https://github.com/anthony-spruyt/container-images/commit/3f7f71caa68a2e7c3c8fbe5651dd58de72f1ffe7))
+* **deps:** update container image docker.io/astral/uv to v0.13.15 ([#3205](https://github.com/anthony-spruyt/container-images/issues/3205)) ([9929cb0](https://github.com/anthony-spruyt/container-images/commit/9929cb041e629856ab22255498c12cb41da2e5a4))
+* **deps:** update container image docker.io/valkey/valkey to v9.2.2 ([#3155](https://github.com/anthony-spruyt/container-images/issues/3155)) ([e6ad527](https://github.com/anthony-spruyt/container-images/commit/e6ad527a87631d862b64ca7f91cae2ffb1a78ba2))
+* **deps:** update container image python to 03d49e0 ([#3185](https://github.com/anthony-spruyt/container-images/issues/3185)) ([8ea4e58](https://github.com/anthony-spruyt/container-images/commit/8ea4e583fec91f945880d55371f1d3b309a56e1f))
+
 ## [1.7.11](https://github.com/anthony-spruyt/container-images/compare/llm-tool-guard-1.7.10...llm-tool-guard-1.7.11) (2026-12-12)
 
 

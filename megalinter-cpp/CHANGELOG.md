@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.1.11](https://github.com/anthony-spruyt/container-images/compare/megalinter-cpp-1.1.10...megalinter-cpp-1.1.11) (2026-12-23)
+
+
+### Dependencies
+
+* **megalinter:** weekly linter version refresh ([#3214](https://github.com/anthony-spruyt/container-images/issues/3214)) ([845e46a](https://github.com/anthony-spruyt/container-images/commit/845e46ae3601b69707044650d45dfd97513c2148))
+
 ## [1.1.10](https://github.com/anthony-spruyt/container-images/compare/megalinter-cpp-1.1.9...megalinter-cpp-1.1.10) (2026-12-12)
 
 

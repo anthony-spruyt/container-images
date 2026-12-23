@@ -1,5 +1,22 @@
 # Changelog
 
+## [2.5.10](https://github.com/anthony-spruyt/container-images/compare/devcontainer-common-2.5.9...devcontainer-common-2.5.10) (2026-12-23)
+
+
+### Dependencies
+
+* **deps:** update container image ghcr.io/devcontainers/features/python to v1.8.2 ([#3156](https://github.com/anthony-spruyt/container-images/issues/3156)) ([4faaa13](https://github.com/anthony-spruyt/container-images/commit/4faaa1330171a5317399c5d81a472c3235478d4e))
+* **deps:** update dependency @aikidosec/safe-chain to v1.5.31 ([#3157](https://github.com/anthony-spruyt/container-images/issues/3157)) ([c07e5b3](https://github.com/anthony-spruyt/container-images/commit/c07e5b3accfb1099aae45e8ee2cfc27e55dbb8ad))
+* **deps:** update dependency cli/cli to v2.107.0 ([#3171](https://github.com/anthony-spruyt/container-images/issues/3171)) ([874e523](https://github.com/anthony-spruyt/container-images/commit/874e523cb926a0416c643b69e6dbd92a4f91cb52))
+* **deps:** update dependency pipx to v1.20.0 ([#3173](https://github.com/anthony-spruyt/container-images/issues/3173)) ([d933637](https://github.com/anthony-spruyt/container-images/commit/d9336378ffabfe5955d7bcc3ab91da8c0f6be94f))
+* **deps:** update dependency pipx to v1.21.0 ([#3190](https://github.com/anthony-spruyt/container-images/issues/3190)) ([8b065ef](https://github.com/anthony-spruyt/container-images/commit/8b065ef7bbfefb7d966e42b20539b252ac324be8))
+* **deps:** update dependency pipx to v1.21.1 ([#3199](https://github.com/anthony-spruyt/container-images/issues/3199)) ([e3154db](https://github.com/anthony-spruyt/container-images/commit/e3154db7ab45f982b486c3f1eff8fec48de32407))
+* **deps:** update dependency pipx to v1.21.2 ([#3209](https://github.com/anthony-spruyt/container-images/issues/3209)) ([33a0c29](https://github.com/anthony-spruyt/container-images/commit/33a0c299ce67bed77d258058bebd27902ea8ea37))
+* **deps:** update dependency pipx to v1.21.3 ([#3212](https://github.com/anthony-spruyt/container-images/issues/3212)) ([0abcb9d](https://github.com/anthony-spruyt/container-images/commit/0abcb9dd0312e7fcfe56032ce5e4639e4bdb05eb))
+* **deps:** update dependency pipx to v1.21.4 ([#3217](https://github.com/anthony-spruyt/container-images/issues/3217)) ([436c36b](https://github.com/anthony-spruyt/container-images/commit/436c36bbdcafd7c1f8bb45ca3eae7bcb360b318b))
+* **deps:** update dependency pipx to v1.21.5 ([#3223](https://github.com/anthony-spruyt/container-images/issues/3223)) ([93b4f51](https://github.com/anthony-spruyt/container-images/commit/93b4f51c6c3d39072618e8abbe1e14aa20928c57))
+* **deps:** update node.js to v26.15.0 ([#3137](https://github.com/anthony-spruyt/container-images/issues/3137)) ([30d0426](https://github.com/anthony-spruyt/container-images/commit/30d0426d7abc8e8cf1d63c9c4c5dc32b4eef2fa0))
+
 ## [2.5.9](https://github.com/anthony-spruyt/container-images/compare/devcontainer-common-2.5.8...devcontainer-common-2.5.9) (2026-12-12)
 
 

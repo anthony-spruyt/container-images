@@ -1,5 +1,13 @@
 # Changelog
 
+## [1.0.124](https://github.com/anthony-spruyt/container-images/compare/claude-agent-write-1.0.123...claude-agent-write-1.0.124) (2026-12-23)
+
+
+### Dependencies
+
+* **deps:** update container image ghcr.io/anthony-spruyt/claude-agent-read to v1.1.20 ([#3124](https://github.com/anthony-spruyt/container-images/issues/3124)) ([02f777b](https://github.com/anthony-spruyt/container-images/commit/02f777ba069e63d0723602b75b724c8b8471467f))
+* **deps:** update container image golang to v1.27.5 ([#3186](https://github.com/anthony-spruyt/container-images/issues/3186)) ([2a6058b](https://github.com/anthony-spruyt/container-images/commit/2a6058b5adf890678bad0662e15caeedc32b827a))
+
 ## [1.0.123](https://github.com/anthony-spruyt/container-images/compare/claude-agent-write-1.0.122...claude-agent-write-1.0.123) (2026-12-12)
 
 
