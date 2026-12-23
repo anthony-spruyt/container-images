@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.0.36](https://github.com/anthony-spruyt/container-images/compare/coder-gitops-1.0.35...coder-gitops-1.0.36) (2026-12-23)
+
+
+### Dependencies
+
+* **deps:** update dependency kubernetes/kubernetes to v1.37.4 ([#3151](https://github.com/anthony-spruyt/container-images/issues/3151)) ([27915fa](https://github.com/anthony-spruyt/container-images/commit/27915fa77eac917cc9a669973f8cc0b4bfc6d17f))
+
 ## [1.0.35](https://github.com/anthony-spruyt/container-images/compare/coder-gitops-1.0.34...coder-gitops-1.0.35) (2026-12-12)
 
 
