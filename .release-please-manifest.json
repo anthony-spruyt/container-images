@@ -1,17 +1,17 @@
 {
-  "chrony": "5.0.10",
-  "claude-agent-read": "1.1.21",
-  "claude-agent-spruyt-labs": "1.0.142",
-  "claude-agent-write": "1.0.124",
-  "coder-gitops": "1.0.36",
-  "devcontainer-common": "2.5.10",
-  "llm-tool-guard": "1.7.12",
-  "llm-tool-guard-model": "1.1.10",
+  "chrony": "5.0.11",
+  "claude-agent-read": "1.1.22",
+  "claude-agent-spruyt-labs": "1.0.143",
+  "claude-agent-write": "1.0.125",
+  "coder-gitops": "1.0.37",
+  "devcontainer-common": "2.5.11",
+  "llm-tool-guard": "1.7.13",
+  "llm-tool-guard-model": "1.1.11",
   "megalinter-base": "1.0.11",
   "megalinter-cpp": "1.1.11",
   "megalinter-go": "2.1.12",
   "megalinter-python": "1.1.11",
   "megalinter-spruyt-labs": "3.1.14",
   "megalinter-typescript": "1.0.11",
-  "ssh-key-rotation": "2.0.16"
+  "ssh-key-rotation": "2.0.17"
 }

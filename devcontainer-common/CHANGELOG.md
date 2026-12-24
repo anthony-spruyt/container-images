@@ -1,5 +1,14 @@
 # Changelog
 
+## [2.5.11](https://github.com/anthony-spruyt/container-images/compare/devcontainer-common-2.5.10...devcontainer-common-2.5.11) (2026-12-24)
+
+
+### Dependencies
+
+* **deps:** update dependency cli/cli to v2.108.0 ([#3253](https://github.com/anthony-spruyt/container-images/issues/3253)) ([8027804](https://github.com/anthony-spruyt/container-images/commit/8027804114c409be6ca4b75d4ce09626d843c3dc))
+* **deps:** update dependency pipx to v1.21.7 ([#3264](https://github.com/anthony-spruyt/container-images/issues/3264)) ([46bd1b0](https://github.com/anthony-spruyt/container-images/commit/46bd1b0c674eddf3639d0a8456390cde49c795cd))
+* **deps:** update node.js to v26.15.1 ([#3256](https://github.com/anthony-spruyt/container-images/issues/3256)) ([c442438](https://github.com/anthony-spruyt/container-images/commit/c44243860e299cb1aad9fb381ea9fed4f4a80d9d))
+
 ## [2.5.10](https://github.com/anthony-spruyt/container-images/compare/devcontainer-common-2.5.9...devcontainer-common-2.5.10) (2026-12-23)
 
 

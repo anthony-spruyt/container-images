@@ -1,5 +1,19 @@
 # Changelog
 
+## [1.7.13](https://github.com/anthony-spruyt/container-images/compare/llm-tool-guard-1.7.12...llm-tool-guard-1.7.13) (2026-12-24)
+
+
+### Bug Fixes
+
+* **deps:** update dependency uvicorn to v0.58.0 ([#3192](https://github.com/anthony-spruyt/container-images/issues/3192)) ([6267233](https://github.com/anthony-spruyt/container-images/commit/6267233e8b1241d8cbf4fa967ba74e07390a4f04))
+
+
+### Dependencies
+
+* **deps:** update container image docker.io/astral/uv to v0.13.16 ([#3239](https://github.com/anthony-spruyt/container-images/issues/3239)) ([ced5aa3](https://github.com/anthony-spruyt/container-images/commit/ced5aa3c1caf4f1bc2d7053b96edae6878487f48))
+* **deps:** update container image docker.io/astral/uv to v0.13.17 ([#3252](https://github.com/anthony-spruyt/container-images/issues/3252)) ([3745ff9](https://github.com/anthony-spruyt/container-images/commit/3745ff9ae4fbc19329abb3c2a869e5c48b26b538))
+* **deps:** update container image docker.io/valkey/valkey to 4f4df43 ([#3245](https://github.com/anthony-spruyt/container-images/issues/3245)) ([c9f1f4a](https://github.com/anthony-spruyt/container-images/commit/c9f1f4aafe8f57de92ee8e8785cda35921482b19))
+
 ## [1.7.12](https://github.com/anthony-spruyt/container-images/compare/llm-tool-guard-1.7.11...llm-tool-guard-1.7.12) (2026-12-23)
 
 
