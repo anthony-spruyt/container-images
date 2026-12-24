@@ -4,7 +4,7 @@ linters:
 
 # Upstream's go flavor installs Go from apk, which trails the go directive our modules declare
 # renovate: datasource=docker depName=golang
-go_image: "docker.io/library/golang:1.27.4-alpine@sha256:70bd7ddea8b6cbe5d6943cde279d6b67feb10cc924fb9100d1d8757c1575b280"
+go_image: "docker.io/library/golang:1.27.5-alpine@sha256:8a75a689dd0c842764e6df05ff6d8a06fd2c2824f3668352f747bef28e6b39fa"
 
 # GOTOOLCHAIN=local: a newer go directive must fail the run, not download a toolchain golangci-lint cannot load
 # GOMODCACHE: the default under /go is root-owned, and lint.sh runs the container as the host user
