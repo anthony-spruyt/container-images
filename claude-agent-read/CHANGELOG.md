@@ -1,5 +1,15 @@
 # Changelog
 
+## [1.1.22](https://github.com/anthony-spruyt/container-images/compare/claude-agent-read-1.1.21...claude-agent-read-1.1.22) (2026-12-24)
+
+
+### Dependencies
+
+* **deps:** update dependency @anthropic-ai/claude-code to v2.1.357 ([#3242](https://github.com/anthony-spruyt/container-images/issues/3242)) ([3d907da](https://github.com/anthony-spruyt/container-images/commit/3d907dab36ff9f21643332d7bbdc2e243a9d94f3))
+* **deps:** update dependency @anthropic-ai/claude-code to v2.1.358 ([#3260](https://github.com/anthony-spruyt/container-images/issues/3260)) ([d78706e](https://github.com/anthony-spruyt/container-images/commit/d78706e50bdc2b064175f819c4240e4853f2651c))
+* **deps:** update dependency cli/cli to v2.108.0 ([#3253](https://github.com/anthony-spruyt/container-images/issues/3253)) ([8027804](https://github.com/anthony-spruyt/container-images/commit/8027804114c409be6ca4b75d4ce09626d843c3dc))
+* **deps:** update node.js to v26.15.1 ([#3256](https://github.com/anthony-spruyt/container-images/issues/3256)) ([c442438](https://github.com/anthony-spruyt/container-images/commit/c44243860e299cb1aad9fb381ea9fed4f4a80d9d))
+
 ## [1.1.21](https://github.com/anthony-spruyt/container-images/compare/claude-agent-read-1.1.20...claude-agent-read-1.1.21) (2026-12-23)
 
 

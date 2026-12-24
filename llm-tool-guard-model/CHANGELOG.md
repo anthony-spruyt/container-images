@@ -1,5 +1,13 @@
 # Changelog
 
+## [1.1.11](https://github.com/anthony-spruyt/container-images/compare/llm-tool-guard-model-1.1.10...llm-tool-guard-model-1.1.11) (2026-12-24)
+
+
+### Dependencies
+
+* **deps:** update container image docker.io/astral/uv to v0.13.16 ([#3239](https://github.com/anthony-spruyt/container-images/issues/3239)) ([ced5aa3](https://github.com/anthony-spruyt/container-images/commit/ced5aa3c1caf4f1bc2d7053b96edae6878487f48))
+* **deps:** update container image docker.io/astral/uv to v0.13.17 ([#3252](https://github.com/anthony-spruyt/container-images/issues/3252)) ([3745ff9](https://github.com/anthony-spruyt/container-images/commit/3745ff9ae4fbc19329abb3c2a869e5c48b26b538))
+
 ## [1.1.10](https://github.com/anthony-spruyt/container-images/compare/llm-tool-guard-model-1.1.9...llm-tool-guard-model-1.1.10) (2026-12-23)
 
 
