@@ -6,7 +6,7 @@ ARG GMMLIB_VERSION=22.10.2
 ARG IGC_VERSION=2.43.9
 ARG IGC_BUILD=23453
 
-FROM docker.io/astral/uv:0.13.17@sha256:8378047194bd6f361220fb1a9af9cebb3f348ae967f2c7d5997d47fc3dd64fe9 AS uv
+FROM docker.io/astral/uv:0.14.0@sha256:63f073253f2826c7776cfd6072c08003422c4ada0ed87c7edc734ad2358f2c7f AS uv
 
 # The OpenCL driver, its compiler and its memory library, each checksummed. Bump them together: the driver package
 # depends on the one IGC release it pairs with (see its Depends), and the apt install in the final stage fails otherwise.
