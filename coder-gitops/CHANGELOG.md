@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.0.37](https://github.com/anthony-spruyt/container-images/compare/coder-gitops-1.0.36...coder-gitops-1.0.37) (2026-12-26)
+
+
+### Dependencies
+
+* **deps:** update container image alpine to deacde4 ([#3238](https://github.com/anthony-spruyt/container-images/issues/3238)) ([c2161e5](https://github.com/anthony-spruyt/container-images/commit/c2161e57f72a4fe7477731a17fc974a71d01cfaf))
+
 ## [1.0.36](https://github.com/anthony-spruyt/container-images/compare/coder-gitops-1.0.35...coder-gitops-1.0.36) (2026-12-23)
 
 

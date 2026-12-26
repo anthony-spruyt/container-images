@@ -1,5 +1,12 @@
 # Changelog
 
+## [5.0.11](https://github.com/anthony-spruyt/container-images/compare/chrony-5.0.10...chrony-5.0.11) (2026-12-26)
+
+
+### Dependencies
+
+* **deps:** update container image alpine to deacde4 ([#3238](https://github.com/anthony-spruyt/container-images/issues/3238)) ([c2161e5](https://github.com/anthony-spruyt/container-images/commit/c2161e57f72a4fe7477731a17fc974a71d01cfaf))
+
 ## [5.0.10](https://github.com/anthony-spruyt/container-images/compare/chrony-5.0.9...chrony-5.0.10) (2026-12-12)
 
 
