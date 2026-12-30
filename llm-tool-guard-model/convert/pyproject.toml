@@ -6,7 +6,7 @@ dependencies = [
     "torch==2.15.0+cpu",
     "transformers==5.27.1",
     "openvino==2026.5.1",
-    "numpy==2.5.5",
+    "numpy==2.6.0",
 ]
 
 [tool.uv]
