@@ -9,7 +9,7 @@ dependencies = [
     "transformers==5.27.1",
     "tokenizers==0.23.3",
     "openvino==2026.5.1",
-    "numpy==2.5.5",
+    "numpy==2.6.0",
     "pydantic==2.14.4",
     "redis==8.2.1",
     "prometheus-client==0.27.0",
