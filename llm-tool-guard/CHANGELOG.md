@@ -1,5 +1,20 @@
 # Changelog
 
+## [1.7.14](https://github.com/anthony-spruyt/container-images/compare/llm-tool-guard-1.7.13...llm-tool-guard-1.7.14) (2027-01-02)
+
+
+### Bug Fixes
+
+* **deps:** update dependency fastapi to v0.168.4 ([#3232](https://github.com/anthony-spruyt/container-images/issues/3232)) ([7cd53f9](https://github.com/anthony-spruyt/container-images/commit/7cd53f9c316b1cdb23932a1bf25ff1241d68e4f9))
+* **deps:** update dependency fastapi to v0.168.5 ([#3319](https://github.com/anthony-spruyt/container-images/issues/3319)) ([a53f2a2](https://github.com/anthony-spruyt/container-images/commit/a53f2a2beb2d71b0f0b7bf6f3e0372afd34cf2a7))
+* **deps:** update dependency httpx2 to v2.18.2 ([#3307](https://github.com/anthony-spruyt/container-images/issues/3307)) ([ac862f4](https://github.com/anthony-spruyt/container-images/commit/ac862f41b283bd19c7fe5dcfd91c6233357c7187))
+
+
+### Dependencies
+
+* **deps:** lock file maintenance ([#3312](https://github.com/anthony-spruyt/container-images/issues/3312)) ([a0db783](https://github.com/anthony-spruyt/container-images/commit/a0db783864b2df1c3aaf8484735186064f9e3aa6))
+* **deps:** update container image python to 6d1ef73 ([#3303](https://github.com/anthony-spruyt/container-images/issues/3303)) ([e98255c](https://github.com/anthony-spruyt/container-images/commit/e98255c347d76dabaabc6e0c526341b7c18d81ab))
+
 ## [1.7.13](https://github.com/anthony-spruyt/container-images/compare/llm-tool-guard-1.7.12...llm-tool-guard-1.7.13) (2026-12-28)
 
 

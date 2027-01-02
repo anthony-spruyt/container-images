@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.0.126](https://github.com/anthony-spruyt/container-images/compare/claude-agent-write-1.0.125...claude-agent-write-1.0.126) (2027-01-02)
+
+
+### Dependencies
+
+* **deps:** update container image ghcr.io/anthony-spruyt/claude-agent-read to v1.1.22 ([#3288](https://github.com/anthony-spruyt/container-images/issues/3288)) ([193a974](https://github.com/anthony-spruyt/container-images/commit/193a974ac68822ec84d1902d42a844156a3cf66f))
+
 ## [1.0.125](https://github.com/anthony-spruyt/container-images/compare/claude-agent-write-1.0.124...claude-agent-write-1.0.125) (2026-12-28)
 
 

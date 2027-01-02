@@ -1,5 +1,12 @@
 # Changelog
 
+## [2.5.12](https://github.com/anthony-spruyt/container-images/compare/devcontainer-common-2.5.11...devcontainer-common-2.5.12) (2027-01-02)
+
+
+### Dependencies
+
+* **deps:** update dependency @aikidosec/safe-chain to v1.5.32 ([#3285](https://github.com/anthony-spruyt/container-images/issues/3285)) ([eff3dfc](https://github.com/anthony-spruyt/container-images/commit/eff3dfc037aa9481e49adbcbc48ddc78892f0051))
+
 ## [2.5.11](https://github.com/anthony-spruyt/container-images/compare/devcontainer-common-2.5.10...devcontainer-common-2.5.11) (2026-12-28)
 
 
