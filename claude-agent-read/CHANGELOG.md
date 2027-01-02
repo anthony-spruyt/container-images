@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.1.23](https://github.com/anthony-spruyt/container-images/compare/claude-agent-read-1.1.22...claude-agent-read-1.1.23) (2027-01-02)
+
+
+### Dependencies
+
+* **deps:** update dependency @aikidosec/safe-chain to v1.5.32 ([#3285](https://github.com/anthony-spruyt/container-images/issues/3285)) ([eff3dfc](https://github.com/anthony-spruyt/container-images/commit/eff3dfc037aa9481e49adbcbc48ddc78892f0051))
+
 ## [1.1.22](https://github.com/anthony-spruyt/container-images/compare/claude-agent-read-1.1.21...claude-agent-read-1.1.22) (2026-12-28)
 
 

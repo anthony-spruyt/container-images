@@ -1,5 +1,15 @@
 # Changelog
 
+## [1.1.12](https://github.com/anthony-spruyt/container-images/compare/llm-tool-guard-model-1.1.11...llm-tool-guard-model-1.1.12) (2027-01-02)
+
+
+### Dependencies
+
+* **deps:** lock file maintenance ([#3312](https://github.com/anthony-spruyt/container-images/issues/3312)) ([a0db783](https://github.com/anthony-spruyt/container-images/commit/a0db783864b2df1c3aaf8484735186064f9e3aa6))
+* **deps:** refresh pip-compile outputs ([#3313](https://github.com/anthony-spruyt/container-images/issues/3313)) ([fe854ed](https://github.com/anthony-spruyt/container-images/commit/fe854edfeb970315166e922e2f4425848a27531c))
+* **deps:** update container image python to 6d1ef73 ([#3303](https://github.com/anthony-spruyt/container-images/issues/3303)) ([e98255c](https://github.com/anthony-spruyt/container-images/commit/e98255c347d76dabaabc6e0c526341b7c18d81ab))
+* **deps:** update dependency huggingface_hub to v2.8.0 ([#3200](https://github.com/anthony-spruyt/container-images/issues/3200)) ([fa56f6a](https://github.com/anthony-spruyt/container-images/commit/fa56f6adee9048f54fda93692d683dd4a52ed2f7))
+
 ## [1.1.11](https://github.com/anthony-spruyt/container-images/compare/llm-tool-guard-model-1.1.10...llm-tool-guard-model-1.1.11) (2026-12-28)
 
 

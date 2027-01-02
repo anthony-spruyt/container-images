@@ -1,5 +1,12 @@
 # Changelog
 
+## [3.1.15](https://github.com/anthony-spruyt/container-images/compare/megalinter-spruyt-labs-v3.1.14...megalinter-spruyt-labs-v3.1.15) (2027-01-02)
+
+
+### Dependencies
+
+* **deps:** update dependency @biomejs/biome to v2.6.12 ([#3297](https://github.com/anthony-spruyt/container-images/issues/3297)) ([59f3944](https://github.com/anthony-spruyt/container-images/commit/59f3944813189f8d6f782d158b520d69f6894b8d))
+
 ## [3.1.14](https://github.com/anthony-spruyt/container-images/compare/megalinter-spruyt-labs-v3.1.13...megalinter-spruyt-labs-v3.1.14) (2026-12-23)
 
 

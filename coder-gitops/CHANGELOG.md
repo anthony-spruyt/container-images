@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.0.38](https://github.com/anthony-spruyt/container-images/compare/coder-gitops-1.0.37...coder-gitops-1.0.38) (2027-01-02)
+
+
+### Dependencies
+
+* **deps:** update dependency coder to v2.39.9 ([#3306](https://github.com/anthony-spruyt/container-images/issues/3306)) ([081e702](https://github.com/anthony-spruyt/container-images/commit/081e7028de69af2097a99724f74c7a240f795512))
+
 ## [1.0.37](https://github.com/anthony-spruyt/container-images/compare/coder-gitops-1.0.36...coder-gitops-1.0.37) (2026-12-28)
 
 
